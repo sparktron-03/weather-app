@@ -1,2 +1,15 @@
-# weather-app
-Modern Weather App with real-time weather updates, 5-day forecast, dark mode and responsive UI.
+# Weather App
+
+A responsive weather app built using:
+
+- HTML
+- CSS
+- JavaScript
+- OpenWeather API
+
+Features:
+- Current weather
+- 5-day forecast
+- Dark mode
+- Responsive design
+- Horizontal forecast cards
